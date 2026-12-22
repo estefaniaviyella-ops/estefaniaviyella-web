@@ -1,11 +1,13 @@
 :root {
-  --fondo: #FBFAF7;                 /* fondo claro */
+  --fondo: #F8FBF3;                 /* fondo de la referencia, un blanco con verde */
   --abierto: #FFFFFF;              /* pestaña y panel abiertos */
   --linea: #262626;                 /* línea de puntos */
-  --menta: #F2E297;                 /* amarillo del menú */
-  --tinta: #262626;
+  --menta: #FFFFFF;                 /* sin el mostaza: panel en blanco */
+  --tinta: #111111;
   --hueco: #E7E4DC;
   --mono: var(--fuente-mono), "DM Mono", ui-monospace, monospace;
+  /* sustituto libre de la Sabon de la referencia */
+  --serif: var(--fuente-serif), "EB Garamond", Garamond, Georgia, serif;
   /* a falta de Neue Haas Grotesk: Helvetica Neue en Mac, Inter Tight en el resto */
   --grotesk: "Neue Haas Grotesk Display Pro", "Neue Haas Grotesk Text Pro", "Helvetica Neue",
     var(--fuente-grotesk), Helvetica, Arial, sans-serif;
@@ -23,7 +25,7 @@
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html, body { background: var(--fondo); color: var(--tinta); }
-body { font-family: var(--mono); font-weight: 300; -webkit-font-smoothing: antialiased; }
+body { font-family: var(--serif); font-weight: 400; -webkit-font-smoothing: antialiased; }
 button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; text-align: left; }
 a { color: inherit; text-decoration: none; }
 ul { list-style: none; }
@@ -68,7 +70,7 @@ img { display: block; }
 .visor .flechas .aviso { font-family: var(--grotesk); font-size: 12px; text-transform: uppercase; letter-spacing: .04em; opacity: .55; }
 .ficha {
   position: absolute; z-index: 5; right: var(--g); bottom: 24px; width: min(640px, 30vw);
-  font-size: 14.5px; line-height: 1.375; white-space: pre-line;
+  font-family: var(--serif); font-size: 16.5px; line-height: 1.28; white-space: pre-line;
 }
 
 
@@ -99,7 +101,7 @@ img { display: block; }
 /* ───────── Contenidos (panel en escritorio, menú desplegado en móvil) ───────── */
 .lista .cabecera {
   display: flex; justify-content: space-between; padding-bottom: 10px; margin-bottom: 4px;
-  font-weight: 400; font-size: 11px; text-transform: uppercase; letter-spacing: .06em; background: var(--puntos-abajo);
+  font-family: var(--grotesk); font-weight: 400; font-size: 11px; text-transform: uppercase; letter-spacing: .06em; background: var(--puntos-abajo);
 }
 .lista { display: flex; flex-direction: column; gap: 36px; }
 .lista h3 {
@@ -107,20 +109,20 @@ img { display: block; }
   padding-bottom: 4px; margin-bottom: 4px; background: var(--puntos-abajo);
 }
 .lista .ir { font: inherit; color: inherit; text-transform: inherit; letter-spacing: inherit; padding: 0; }
-.lista .pronto { font-size: 14.5px; font-weight: 300; color: rgba(38, 38, 38, .5); padding-top: 4px; }
+.lista .pronto { font-size: 17px; font-weight: 400; color: rgba(38, 38, 38, .5); padding-top: 4px; }
 .filas li a {
   display: flex; justify-content: space-between; align-items: baseline; padding: 0 0 4px; line-height: 20px; margin-top: 4px;   /* filas compactas como la referencia */
-  font-size: 14.5px; font-weight: 300; background: var(--puntos-abajo);
+  font-size: 17px; font-weight: 400; background: var(--puntos-abajo);
 }
 .filas li.sel .titulo, .filas li a:hover .titulo { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 
 .acerca { display: flex; flex-direction: column; gap: 52px; }   /* aire entre texto, foto, inglés y enlaces */
 .acerca .foto, .foto-suave { filter: contrast(.82) brightness(1.06); }   /* retrato con menos contraste */
 .acerca .foto { width: 170px; height: auto; cursor: zoom-in; }
-.acerca p { max-width: 420px; font-size: 14.5px; line-height: 1.375; white-space: pre-line; }
+.acerca p { max-width: 420px; font-size: 20px; line-height: 1.22; white-space: pre-line; }
 /* el texto de dentro de los paneles, en la grotesca */
-.panel-interior { font-family: var(--grotesk); font-weight: 400; letter-spacing: 0; }
-.acerca .ingles { font-style: italic; }   /* la versión en inglés, debajo de la foto */
+.panel-interior { font-family: var(--serif); font-weight: 400; letter-spacing: 0; }
+.acerca .ingles { font-style: italic; color: rgba(17,17,17,.62); }   /* la versión en inglés, debajo de la foto */
 .redes { display: flex; gap: 24px; margin-top: auto; }   /* Instagram y Email al fondo del panel */
 .redes a { font-family: var(--grotesk); font-weight: 400; font-size: 15px; text-transform: uppercase; letter-spacing: .04em; padding: 8px 0; }
 
@@ -129,7 +131,7 @@ img { display: block; }
 .cv-col { display: flex; flex-direction: column; gap: 28px; }
 .cv-bloque { display: flex; flex-direction: column; gap: 12px; }
 .cv h3 { font-family: var(--grotesk); font-weight: 400; font-size: 15px; text-transform: uppercase; letter-spacing: .04em; padding-bottom: 4px; background: var(--puntos-abajo); }
-.cv p { font-size: 14.5px; line-height: 1.375; white-space: pre-line; }
+.cv p { font-size: 17px; line-height: 1.25; white-space: pre-line; }
 
 /* El menú de franjas solo existe en móvil */
 .menu { display: none; }
