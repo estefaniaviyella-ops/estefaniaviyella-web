@@ -120,7 +120,6 @@ img { display: block; }
 .acerca p { max-width: 420px; font-size: 14.5px; line-height: 1.375; white-space: pre-line; }
 /* el texto de dentro de los paneles, en la grotesca */
 .panel-interior { font-family: var(--grotesk); font-weight: 400; letter-spacing: 0; }
-.acerca .gracias { align-self: flex-end; margin-top: -30px; font-family: var(--grotesk); font-size: 13px; opacity: .55; }
 .acerca .ingles { font-style: italic; }   /* la versión en inglés, debajo de la foto */
 .redes { display: flex; gap: 24px; margin-top: auto; }   /* Instagram y Email al fondo del panel */
 .redes a { font-family: var(--grotesk); font-weight: 400; font-size: 15px; text-transform: uppercase; letter-spacing: .04em; padding: 8px 0; }
